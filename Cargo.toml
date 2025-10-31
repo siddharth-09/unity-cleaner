@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 authors = ["09siddharth.panchal@gmail.com"]
 description = "A TUI tool to clean Unity project files (Library, Temp, Logs, etc.)"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/siddharth-09/unity-cleaner"  # Your repo URL
 homepage = "https://github.com/siddharth-09/unity-cleaner"
 documentation = "https://github.com/siddharth-09/unity-cleaner"
