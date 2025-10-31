@@ -1,0 +1,20 @@
+[package]
+name = "unity-cleaner"
+version = "0.1.0"
+edition = "2024"
+authors = ["09siddharth.panchal@gmail.com"]
+description = "A TUI tool to clean Unity project files (Library, Temp, Logs, etc.)"
+repository = "https://github.com/siddharth-09/unity-cleaner"  # Your repo URL
+homepage = "https://github.com/siddharth-09/unity-cleaner"
+documentation = "https://github.com/siddharth-09/unity-cleaner"
+keywords = ["unity", "cleaner", "tui", "gamedev", "tool"]
+categories = ["command-line-utilities", "development-tools"]
+readme = "README.md"
+
+[dependencies]
+crossterm = "0.29.0"
+dir-size = "0.1.1"
+ratatui = "0.29.0"
+system_diskinfo = "0.2.2"
+tokio = { version = "1.48.0" , features = ["full"]}
+walkdir = "2.5.0"
